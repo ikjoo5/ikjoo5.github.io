@@ -13,12 +13,15 @@ class Document(HTMLParser):
     def __init__(self):
         super().__init__()
         self.ids = set()
+        self.section_ids = []
         self.local_resources = set()
         self.anchors = []
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if 'id' in attrs:
             self.ids.add(attrs['id'])
+            if tag == 'section':
+                self.section_ids.append(attrs['id'])
         for key in ('src', 'href'):
             value = attrs.get(key, '')
             if value.startswith('#'):
@@ -47,13 +50,15 @@ class SiteSmokeTest(unittest.TestCase):
             self.assertEqual(response.status, 200)
             document = Document()
             document.feed(response.read().decode())
-        self.assertTrue({'main', 'about', 'publications', 'projects'} <= document.ids)
+        self.assertTrue({'main', 'news', 'about', 'publications', 'projects'} <= document.ids)
+        about_index = document.section_ids.index('about')
+        self.assertEqual(document.section_ids[about_index:about_index + 3], ['about', 'news', 'publications'])
         for anchor in document.anchors:
             with self.subTest(anchor=anchor):
                 self.assertIn(anchor, document.ids)
     def test_all_html_resources_are_served(self):
         document = Document()
-        document.feed((ROOT / 'index.html').read_text())
+        document.feed((ROOT / 'index.html').read_text(encoding='utf-8'))
         self.assertGreaterEqual(len(document.local_resources), 5)
         for resource in document.local_resources:
             with self.subTest(resource=resource), urlopen(self.base + '/' + resource) as response:

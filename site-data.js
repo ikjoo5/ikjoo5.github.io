@@ -1,48 +1,91 @@
-// 이 파일에서 사이트의 문구와 링크를 모두 수정할 수 있습니다.
+// 이 파일에서 사이트의 문구와 링크를 수정할 수 있습니다.
 // PDF는 assets/ 폴더에 올린 뒤 "assets/파일명.pdf"로 연결하세요.
-// 외부 링크도 가능합니다. 빈 주소("")는 클릭되지 않는 회색 라벨로 표시됩니다.
 window.SITE_DATA = {
   name: "Ikjoo Oh",
   affiliation: "University of Wisconsin–Madison",
-  degree: "Computer Science & Data Science · Undergraduate",
+  degree: "Computer Sciences & Data Science · B.S. expected Spring 2027",
   location: "Madison, Wisconsin",
   email: "ioh22@wisc.edu",
   github: "https://github.com/ikjoo5",
   cvUrl: "assets/CV_IkjooOh.pdf",
-  sopUrl: "", // SOP를 올린 뒤 예: "assets/SOP_IkjooOh.pdf"
+  sopUrl: "",
   bio: [
-    "I’m an undergraduate at the University of Wisconsin–Madison, studying Computer Science and Data Science. My interests span clinical informatics, computer vision, and applied machine learning.",
-    "Previously, I worked on clinical terminology mapping at The Catholic University of Korea’s Medical Informatics Lab. I’m currently an AI orchestration intern at CNAPS.AI."
+    "I’m an undergraduate double majoring in Computer Sciences and Data Science at UW–Madison, where I’m also pursuing a certificate in Economic Analytics. My interests include computer vision, language models, and foundation models that work across images and text.",
+    "At the FEAP Lab, I work with Hantang Qin on vision-language models that inspect microscope images of electrohydrodynamic prints and recommend adjustments to the printing process. I also intern on the AI Orchestration Team at CNAPS.AI. Previously, I worked with Taehoon Ko at the Catholic University of Korea’s BIDA Lab on clinical terminology mapping and chronic disease prediction."
   ],
+  authorUrls: {
+    "Ikjoo Oh": "https://ikjoo5.github.io/",
+    "Chansik Kim": "https://orcid.org/0009-0003-9727-2183",
+    "Taehoon Ko": "https://orcid.org/0000-0002-4045-0036",
+    "Kanghyuck Lee": "https://orcid.org/0009-0006-4257-4776",
+    "Eunsik Choi": "https://orcid.org/0009-0006-8504-4636",
+    "Sung-Hwan Kim": "https://cuk.elsevierpure.com/en/persons/sung-hwan-kim-2/"
+  },
   publications: [
     {
       id: "clinical-terminology",
       title: "Evaluation of RAG-Based Approach for SNOMED CT Concept Mapping of Multi-Institutional Local Clinical Terminology",
       authors: ["Chansik Kim", "Ikjoo Oh", "Jiho Kim", "Taehoon Ko"],
-      venue: "", // 확인된 학회/저널/연도/게재 상태를 넣으세요. 예: "arXiv, 2026"
-      links: { pdf: "", paper: "", code: "" }
+      venue: "JAMIA · Revise and resubmit",
+      description: "Hospitals use different names for the same clinical concept. We combined lexical and semantic search, then reranked the candidate SNOMED CT concepts to match each local term.",
+      image: "assets/research/terminology.png",
+      imageAlt: "Slide 12. Dense and BM25 retrieval find candidate SNOMED CT concepts. A cross-encoder reranks the candidates for evaluation and expert review.",
+      figureUrl: "assets/AMIA-2026-S116.pdf#page=12",
+      links: { slides: "assets/AMIA-2026-S116.pdf" }
+    },
+    {
+      id: "solar-filament",
+      title: "Borrowing Shapes Across Instruments: Synthetic Training Images for Solar Filament Instance Segmentation",
+      authors: ["Ikjoo Oh", "Taegwon Kang", "Seohee Min"],
+      venue: "Preprint in preparation",
+      description: "We used filament shapes from CHASE solar observations to generate synthetic training images. We evaluated how well segmentation models distinguish individual filaments using panoptic quality on a fixed validation set.",
+      image: "assets/research/solar.jpg",
+      imageAlt: "Dark filaments near the solar limb in a GONG H-alpha observation from June 4, 2010.",
+      imageCredit: "GONG/NSO observation from SWEFil, Antonio Reche and Consuelo Cid (CC BY 4.0). Cropped. View the observation credits and data.",
+      figureUrl: "https://github.com/ikjoo5/solar_filament/blob/main/docs/assets/readme/README.md#observation-and-annotation-credits",
+      links: { code: "https://github.com/ikjoo5/solar_filament" }
     },
     {
       id: "chronic-diseases",
-      title: "Predicting comorbid chronic diseases using multi-label learning; a comparative study with electronic health records",
-      authors: ["Kanghyuck Lee", "Ikjoo Oh", "Eunsik Choi", "Sung-Hwan Kim", "Taehoon Ko"],
-      venue: "",
-      links: { pdf: "", paper: "", code: "" }
+      title: "Predicting comorbid chronic diseases using multi-label learning with electronic health records",
+      authors: ["Ikjoo Oh", "Kanghyuck Lee", "Eunsik Choi", "In Yong Choi", "Sung-Hwan Kim", "Taehoon Ko"],
+      venue: "Manuscript under review",
+      description: "We compared tree-based and neural models for predicting four co-occurring chronic diseases from electronic health records. We used SHAP to identify which patient features contributed to each prediction.",
+      image: "assets/research/chronic.png",
+      imageAlt: "Figure 3a compares Hamming loss across models for predicting four chronic diseases.",
+      links: {}
     }
   ],
-  // 게시할 프로젝트를 정한 뒤 아래 주석의 예시를 복사해 넣으세요.
-  // 항목은 원하는 만큼 추가할 수 있습니다. 각 항목의 id는 서로 다르게 지정하세요.
   projects: [
-    // {
-    //   id: "my-project",
-    //   title: "Project title",
-    //   description: "A short description of your project.",
-    //   links: {
-    //     code: "",     // GitHub 저장소 URL
-    //     demo: "",     // 데모 영상 또는 실행 사이트 URL
-    //     pipeline: "", // 파이프라인 PDF 또는 링크
-    //     pdf: ""       // 프로젝트 보고서 PDF 경로 또는 URL
-    //   }
-    // }
+    {
+      id: "esports-analytics",
+      title: "Multimodal AI-Based Esports Analytics Platform",
+      description: "I combined image detections, API data, and player positions over time to support in-game queries. Refining the training data and adding synthetic examples raised detection accuracy from roughly 30–40% to 90%.",
+      links: {}
+    },
+    {
+      id: "solar-challenge",
+      title: "Solar Filament Segmentation Challenge 2026",
+      description: "I combined YOLO26s-seg and a ConvNeXt-Tiny U-Net to segment filaments in full-resolution solar images. The pipeline achieved a panoptic quality score of 0.49.",
+      links: { code: "https://github.com/ikjoo5/solar_filament" }
+    },
+    {
+      id: "ovarian-tumor",
+      title: "Ovarian Tumor Segmentation and Cancer Subtype Classification",
+      description: "I added a denoising autoencoder to a U-Net baseline and studied how ultrasound, CT, and MRI images differ in ovarian cancer analysis.",
+      links: {}
+    },
+    {
+      id: "retail-movement",
+      title: "tracker.ai: Vision-Based Retail Movement Analytics",
+      description: "I built a pipeline that tracks people in retail footage, projects their paths onto a floor plan, and visualizes where they spend time in an interactive 3D heatmap.",
+      links: { code: "https://github.com/ikjoo5/tracker.ai" }
+    },
+    {
+      id: "bank-retention",
+      title: "Bank Customer Retention Using Reinforcement Learning",
+      description: "I built a reinforcement learning prototype to explore customer-retention decisions using simulated banking data. A Streamlit interface shows how the policy responds to different customer states.",
+      links: {}
+    }
   ]
 };

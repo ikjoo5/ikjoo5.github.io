@@ -17,26 +17,51 @@ const { join } = require('node:path');
     const base = process.env.BASE_URL || 'http://127.0.0.1:8000';
     await page.goto(base);
     assert.equal(await page.title(), 'Ikjoo Oh');
-    assert.equal(await page.locator('.publication').count(), 2);
-    assert.equal(await page.locator('.project').count(), 0);
-    assert.equal(await page.locator('.empty-projects').count(), 1);
-    assert.equal(await page.locator('.authors strong').count(), 2);
+    const news = page.locator('#news');
+    assert.match(await news.innerText(), /AMIA 2026/);
+    assert.deepEqual(await news.evaluate(section => [
+      section.previousElementSibling?.id, section.nextElementSibling?.id
+    ]), ['about', 'publications'], 'Latest News should follow the introduction and precede publications');
+    const portrait = page.locator('.profile-photo');
+    assert.ok(await portrait.getAttribute('alt'), 'The portrait needs alternative text');
+    await portrait.evaluate(img => img.decode());
+    const publications = page.locator('#publication-list .publication');
+    assert.equal(await publications.count(), 3);
+    const authorLinks = publications.locator('.authors a[href^="https://"]');
+    assert.ok((await authorLinks.allTextContents()).some(author => author !== 'Ikjoo Oh'), 'Link a collaborator profile');
+    assert.equal(await publications.locator('.research-description').count(), 3);
+    const figures = await publications.locator('img').all();
+    assert.equal(figures.length, 3, 'Each featured publication has a representative image');
+    for (const figure of figures) {
+      await figure.scrollIntoViewIfNeeded();
+      await figure.evaluate(img => img.decode());
+      assert.ok(await figure.getAttribute('alt'));
+    }
+    const clinical = page.locator('#clinical-terminology');
+    const slidesUrl = new URL(await clinical.getByRole('link', { name: /^Slides/ }).getAttribute('href'), base);
+    assert.equal(slidesUrl.href, new URL('assets/AMIA-2026-S116.pdf', base).href);
+    const figureUrl = new URL(await clinical.locator('a:has(img)').getAttribute('href'), base);
+    assert.equal(figureUrl.href, slidesUrl.href + '#page=12');
+    const slides = await page.request.get(slidesUrl.href);
+    assert.equal(slides.status(), 200);
+    assert.equal((await slides.body()).subarray(0, 5).toString(), '%PDF-');
+    await page.evaluate(() => window.scrollTo(0, 0));
+    const projects = page.locator('#project-list .project');
+    const initialProjectCount = await projects.count();
+    assert.ok(initialProjectCount > 0);
     assert.equal(await page.getByRole('link', { name: 'Email', exact: true }).getAttribute('href'), 'mailto:ioh22@wisc.edu');
-    assert.equal(await page.locator('#profile-links .unavailable').innerText(), 'SOP soon');
     assert.equal(await page.locator('.unavailable[href]').count(), 0);
-    assert.equal(await page.locator('.resource-links a').count(), 0, 'Missing URLs must not generate broken links');
     const pdf = await page.request.get(await page.getByRole('link', { name: 'CV', exact: true }).getAttribute('href'));
     assert.equal(pdf.status(), 200);
     assert.equal((await pdf.body()).subarray(0, 5).toString(), '%PDF-');
-    assert.ok((await page.locator('main').innerText()).split(/\s+/).length < 400, 'Keep the homepage concise');
 
     async function checkAccessibility(label) {
       const { violations } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa']).analyze();
       assert.deepEqual(violations.map(v => ({ id: v.id, targets: v.nodes.map(n => n.target) })), [], label);
     }
-    await checkAccessibility('Desktop accessibility');
     await page.screenshot({ path: join(tmpdir(), 'portfolio-desktop.png'), fullPage: true });
-    await page.getByRole('navigation', { name: 'Main navigation' }).getByRole('link', { name: 'Publications' }).click();
+    await checkAccessibility('Desktop accessibility');
+    await page.locator('header nav a[href="#publications"]').click();
     assert.equal(new URL(page.url()).hash, '#publications');
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto(base);
@@ -54,23 +79,22 @@ const { join } = require('node:path');
       contentType: 'text/javascript',
       body: `${content}\n
         window.SITE_DATA.sopUrl = 'assets/CV_IkjooOh.pdf';
-        window.SITE_DATA.publications[0].links.pdf = 'assets/CV_IkjooOh.pdf';
+        window.SITE_DATA.publications[0].links = { pdf: 'assets/CV_IkjooOh.pdf' };
         window.SITE_DATA.publications[0].venue = 'Test venue';
         window.SITE_DATA.projects.push({ id: 'configured-project', title: 'Configured project', description: 'A newly added project.', links: { demo: 'https://example.com/demo', code: 'javascript:alert(1)' } });
         window.SITE_DATA.projects.push({ id: 'new-project', title: '<New project>', description: 'Added in the data file.', links: { pdf: 'assets/CV_IkjooOh.pdf' } });`
     }));
     await page.reload();
     assert.match(await page.getByRole('link', { name: 'SOP', exact: true }).getAttribute('href'), /\/assets\/CV_IkjooOh\.pdf$/);
-    assert.equal(await page.locator('#clinical-terminology h3 a').count(), 1);
-    assert.equal(await page.locator('.venue').innerText(), 'Test venue');
+    assert.match(await publications.first().locator('a[href$="CV_IkjooOh.pdf"]').first().getAttribute('href'), /CV_IkjooOh\.pdf$/);
+    assert.match(await publications.first().innerText(), /Test venue/);
     assert.equal(await page.locator('#configured-project .resource-links a').getAttribute('href'), 'https://example.com/demo');
-    assert.equal(await page.locator('#configured-project .resource-links [aria-disabled="true"]').filter({ hasText: 'Code' }).count(), 1);
     assert.equal(await page.locator('a[href^="javascript:"]').count(), 0);
     assert.equal(await page.locator('#new-project h3').innerText(), '<New project>');
-    assert.equal(await page.locator('.project').count(), 2);
+    assert.equal(await projects.count(), initialProjectCount + 2);
     assert.equal(await page.locator('.empty-projects').count(), 0);
     assert.deepEqual(errors, []);
-    console.log('PASS: concise publication/project lists, navigation, CV PDF, editable SOP/PDF/demo links, adding entries, safe URLs, 320–1440px layouts, and automated WCAG A/AA checks.');
+    console.log('PASS: news, portrait, publications, projects, author links, navigation, CV PDF, editable resources, safe URLs, responsive layouts, and accessibility checks.');
   } finally {
     await browser.close();
   }

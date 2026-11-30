@@ -10,6 +10,7 @@
     if (typeof value !== 'string' || !value.trim()) return '';
     try {
       const url = new URL(value.trim(), location.href);
+      if (location.protocol === 'file:' && /^[\w.-]+\//.test(value.trim()) && url.protocol === 'file:') return url.href;
       return ['https:', 'http:'].includes(url.protocol) ? url.href : '';
     } catch { return ''; }
   }
@@ -24,9 +25,11 @@
     return `<a href="${escape(url)}"${target}${accessibleLabel}>${escape(label)}</a>`;
   }
 
-  const labels = { pdf: 'PDF', paper: 'Paper', code: 'Code', demo: 'Demo', pipeline: 'Pipeline' };
+  const labels = { pdf: 'PDF', paper: 'Paper', code: 'Code', demo: 'Demo', pipeline: 'Pipeline', slides: 'Slides' };
   function resources(entry) {
-    return `<div class="resource-links" role="group" aria-label="Resources for ${escape(entry.title)}">${Object.entries(entry.links || {}).map(([key, url]) => link(labels[key] || key, url, { context: entry.title })).join('')}</div>`;
+    const links = Object.entries(entry.links || {}).filter(([, value]) => value);
+    if (!links.length) return '';
+    return `<div class="resource-links" role="group" aria-label="Resources for ${escape(entry.title)}">${links.map(([key, url]) => link(labels[key] || key, url, { context: entry.title })).join('')}</div>`;
   }
 
   document.title = data.name;
@@ -47,8 +50,17 @@
   document.querySelector('#publication-list').innerHTML = data.publications.map(publication => {
     const titleUrl = safeUrl(publication.links.paper) || safeUrl(publication.links.pdf);
     const title = titleUrl ? `<a href="${escape(titleUrl)}" target="_blank" rel="noopener noreferrer">${escape(publication.title)}</a>` : escape(publication.title);
-    const authors = publication.authors.map(author => author === data.name ? `<strong>${escape(author)}</strong>` : escape(author)).join(', ');
-    return `<article class="entry publication" id="${escape(publication.id)}"><h3>${title}</h3><p class="authors">${authors}</p>${publication.venue ? `<p class="venue">${escape(publication.venue)}</p>` : ''}${resources(publication)}</article>`;
+    const authors = publication.authors.map(author => {
+      const url = safeUrl(data.authorUrls?.[author]);
+      const name = url ? link(author, url) : escape(author);
+      return author === data.name ? `<strong>${name}</strong>` : name;
+    }).join(', ');
+    const imageUrl = safeUrl(publication.image);
+    const figureUrl = safeUrl(publication.figureUrl) || imageUrl;
+    const credit = publication.imageCredit ? ` title="${escape(publication.imageCredit)}"` : '';
+    const thumbnail = imageUrl ? `<a class="research-image" href="${escape(figureUrl)}"${credit}><img src="${escape(imageUrl)}" alt="${escape(publication.imageAlt)}" loading="lazy"></a>` : '';
+    const summary = publication.description ? `<p class="research-description">${escape(publication.description)}</p>` : '';
+    return `<article class="entry publication" id="${escape(publication.id)}">${thumbnail}<div class="publication-copy"><h3>${title}</h3><p class="authors">${authors}</p>${publication.venue ? `<p class="venue">${escape(publication.venue)}</p>` : ''}${summary}${resources(publication)}</div></article>`;
   }).join('');
 
   document.querySelector('#project-list').innerHTML = data.projects.length ? data.projects.map(project => {
