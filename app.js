@@ -39,7 +39,8 @@
   document.querySelector('#certificate').textContent = data.certificate;
   document.querySelector('#biography').innerHTML = data.bio.map((paragraph, i) => {
     const content = escape(paragraph);
-    return i === 0 ? `<p><strong>${content}</strong></p>` : `<p>${content}</p>`;
+    const formatted = i === 0 ? content.replace('research interests', '<strong>$&</strong>') : content;
+    return `<p>${formatted}</p>`;
   }).join('');
   document.querySelector('#footer-name').textContent = data.name;
   document.querySelector('#location').textContent = data.location;

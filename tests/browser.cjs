@@ -31,8 +31,16 @@ const { join } = require('node:path');
     assert.equal(await contact.innerText(), 'ioh22@wisc.edu');
     assert.equal(await contact.getAttribute('href'), 'mailto:ioh22@wisc.edu');
     const firstBio = about.locator('#biography p').first();
-    const interests = firstBio.getByText(/^My research interests\b.*vision[-– ]language models \(VLMs\), and foundation models\.$/i);
-    assert.ok(await interests.evaluate(el => Number(getComputedStyle(el).fontWeight) >= 600), 'Emphasize the research interests sentence');
+    assert.equal(await firstBio.innerText(), 'My research interests include computer vision, language models, vision-language models (VLMs), and foundation models.');
+    const boldText = await firstBio.evaluate(paragraph => {
+      const text = document.createTreeWalker(paragraph, NodeFilter.SHOW_TEXT);
+      let bold = '';
+      while (text.nextNode()) {
+        if (Number(getComputedStyle(text.currentNode.parentElement).fontWeight) >= 600) bold += text.currentNode.textContent;
+      }
+      return bold;
+    });
+    assert.equal(boldText, 'research interests');
     const news = page.locator('#news');
     assert.match(await news.innerText(), /AMIA 2026/);
     assert.deepEqual(await news.evaluate(section => [
