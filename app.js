@@ -18,7 +18,7 @@
   function link(label, value, options = {}) {
     const url = options.email ? value : safeUrl(value);
     if (!url) {
-      return `<span class="unavailable" aria-disabled="true" title="${escape(label)} link coming soon">${escape(label)}${options.soon ? ' <small>soon</small>' : ''}</span>`;
+      return `<span class="unavailable" aria-disabled="true" title="${escape(label)} link coming soon">${escape(label)}</span>`;
     }
     const target = options.email ? '' : ' target="_blank" rel="noopener noreferrer"';
     const accessibleLabel = options.context ? ` aria-label="${escape(label)}: ${escape(options.context)}"` : '';
@@ -43,9 +43,9 @@
   document.querySelector('#profile-links').innerHTML = [
     link('Email', email, { email: true }),
     link('CV', data.cvUrl),
-    link('SOP', data.sopUrl, { soon: true }),
-    link('GitHub', data.github)
-  ].join('<span class="link-separator" aria-hidden="true">/</span>');
+    link('GitHub', data.github),
+    link('LinkedIn', data.linkedin)
+  ].join('');
 
   document.querySelector('#publication-list').innerHTML = data.publications.map(publication => {
     const titleUrl = safeUrl(publication.links.paper) || safeUrl(publication.links.pdf);
@@ -60,7 +60,9 @@
     const credit = publication.imageCredit ? ` title="${escape(publication.imageCredit)}"` : '';
     const thumbnail = imageUrl ? `<a class="research-image" href="${escape(figureUrl)}"${credit}><img src="${escape(imageUrl)}" alt="${escape(publication.imageAlt)}" loading="lazy"></a>` : '';
     const summary = publication.description ? `<p class="research-description">${escape(publication.description)}</p>` : '';
-    return `<article class="entry publication" id="${escape(publication.id)}">${thumbnail}<div class="publication-copy"><h3>${title}</h3><p class="authors">${authors}</p>${publication.venue ? `<p class="venue">${escape(publication.venue)}</p>` : ''}${summary}${resources(publication)}</div></article>`;
+    const venues = [publication.presentation, publication.venue].filter(Boolean)
+      .map(venue => `<p class="venue">${escape(venue)}</p>`).join('');
+    return `<article class="entry publication" id="${escape(publication.id)}">${thumbnail}<div class="publication-copy"><h3>${title}</h3><p class="authors">${authors}</p>${venues}${summary}${resources(publication)}</div></article>`;
   }).join('');
 
   document.querySelector('#project-list').innerHTML = data.projects.length ? data.projects.map(project => {

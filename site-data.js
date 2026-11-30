@@ -7,8 +7,8 @@ window.SITE_DATA = {
   location: "Madison, Wisconsin",
   email: "ioh22@wisc.edu",
   github: "https://github.com/ikjoo5",
+  linkedin: "https://kr.linkedin.com/in/ikjoo-oh-4814643ab/ko",
   cvUrl: "assets/CV_IkjooOh.pdf",
-  sopUrl: "",
   bio: [
     "I’m an undergraduate double majoring in Computer Sciences and Data Science at UW–Madison, where I’m also pursuing a certificate in Economic Analytics. My interests include computer vision, language models, and foundation models that work across images and text.",
     "At the FEAP Lab, I work with Hantang Qin on vision-language models that inspect microscope images of electrohydrodynamic prints and recommend adjustments to the printing process. I also intern on the AI Orchestration Team at CNAPS.AI. Previously, I worked with Taehoon Ko at the Catholic University of Korea’s BIDA Lab on clinical terminology mapping and chronic disease prediction."
@@ -26,7 +26,8 @@ window.SITE_DATA = {
       id: "clinical-terminology",
       title: "Evaluation of RAG-Based Approach for SNOMED CT Concept Mapping of Multi-Institutional Local Clinical Terminology",
       authors: ["Chansik Kim", "Ikjoo Oh", "Jiho Kim", "Taehoon Ko"],
-      venue: "JAMIA · Revise and resubmit",
+      presentation: "AMIA 2026 Oral Presentation",
+      venue: "JAMIA R&R",
       description: "Hospitals use different names for the same clinical concept. We combined lexical and semantic search, then reranked the candidate SNOMED CT concepts to match each local term.",
       image: "assets/research/terminology.png",
       imageAlt: "Slide 12. Dense and BM25 retrieval find candidate SNOMED CT concepts. A cross-encoder reranks the candidates for evaluation and expert review.",

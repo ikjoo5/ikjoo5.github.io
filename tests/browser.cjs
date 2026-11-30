@@ -17,6 +17,10 @@ const { join } = require('node:path');
     const base = process.env.BASE_URL || 'http://127.0.0.1:8000';
     await page.goto(base);
     assert.equal(await page.title(), 'Ikjoo Oh');
+    const profileLinks = page.locator('header #profile-links');
+    assert.deepEqual(await profileLinks.getByRole('link').allInnerTexts(), ['Email', 'CV', 'GitHub', 'LinkedIn']);
+    assert.doesNotMatch(await profileLinks.innerText(), /\bSOP\b/);
+    assert.doesNotMatch(await page.locator('header').innerText(), /\bio\./i);
     const news = page.locator('#news');
     assert.match(await news.innerText(), /AMIA 2026/);
     assert.deepEqual(await news.evaluate(section => [
@@ -38,6 +42,10 @@ const { join } = require('node:path');
       assert.ok(await figure.getAttribute('alt'));
     }
     const clinical = page.locator('#clinical-terminology');
+    const clinicalLines = (await clinical.innerText()).split('\n').map(line => line.trim()).filter(Boolean);
+    const conferenceLine = clinicalLines.indexOf('AMIA 2026 Oral Presentation');
+    assert.ok(conferenceLine >= 0, 'Show the AMIA oral presentation on its own line');
+    assert.equal(clinicalLines[conferenceLine + 1], 'JAMIA R&R', 'Show the journal status immediately below the conference');
     const slidesUrl = new URL(await clinical.getByRole('link', { name: /^Slides/ }).getAttribute('href'), base);
     assert.equal(slidesUrl.href, new URL('assets/AMIA-2026-S116.pdf', base).href);
     const figureUrl = new URL(await clinical.locator('a:has(img)').getAttribute('href'), base);
@@ -78,14 +86,14 @@ const { join } = require('node:path');
     await page.route('**/site-data.js', route => route.fulfill({
       contentType: 'text/javascript',
       body: `${content}\n
-        window.SITE_DATA.sopUrl = 'assets/CV_IkjooOh.pdf';
+        window.SITE_DATA.linkedin = 'https://www.linkedin.com/in/configured-profile/';
         window.SITE_DATA.publications[0].links = { pdf: 'assets/CV_IkjooOh.pdf' };
         window.SITE_DATA.publications[0].venue = 'Test venue';
         window.SITE_DATA.projects.push({ id: 'configured-project', title: 'Configured project', description: 'A newly added project.', links: { demo: 'https://example.com/demo', code: 'javascript:alert(1)' } });
         window.SITE_DATA.projects.push({ id: 'new-project', title: '<New project>', description: 'Added in the data file.', links: { pdf: 'assets/CV_IkjooOh.pdf' } });`
     }));
     await page.reload();
-    assert.match(await page.getByRole('link', { name: 'SOP', exact: true }).getAttribute('href'), /\/assets\/CV_IkjooOh\.pdf$/);
+    assert.equal(await profileLinks.getByRole('link', { name: 'LinkedIn' }).getAttribute('href'), 'https://www.linkedin.com/in/configured-profile/');
     assert.match(await publications.first().locator('a[href$="CV_IkjooOh.pdf"]').first().getAttribute('href'), /CV_IkjooOh\.pdf$/);
     assert.match(await publications.first().innerText(), /Test venue/);
     assert.equal(await page.locator('#configured-project .resource-links a').getAttribute('href'), 'https://example.com/demo');
