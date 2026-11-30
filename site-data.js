@@ -5,7 +5,6 @@ window.SITE_DATA = {
   degree: "Undergraduate student at the University of Wisconsin–Madison",
   major: "Computer Sciences and Data Science",
   certificate: "Economic Analytics",
-  location: "Madison, Wisconsin",
   email: "ioh22@wisc.edu",
   github: "https://github.com/ikjoo5",
   linkedin: "https://kr.linkedin.com/in/ikjoo-oh-4814643ab/ko",

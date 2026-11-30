@@ -42,8 +42,6 @@
     const formatted = i === 0 ? content.replace('research interests', '<strong>$&</strong>') : content;
     return `<p>${formatted}</p>`;
   }).join('');
-  document.querySelector('#footer-name').textContent = data.name;
-  document.querySelector('#location').textContent = data.location;
   const email = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email) ? `mailto:${data.email}` : '';
   document.querySelector('#contact-email').innerHTML = link(data.email, email, { email: true });
   document.querySelector('#profile-links').innerHTML = [
