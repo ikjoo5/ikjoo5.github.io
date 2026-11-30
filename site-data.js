@@ -2,15 +2,16 @@
 // PDF는 assets/ 폴더에 올린 뒤 "assets/파일명.pdf"로 연결하세요.
 window.SITE_DATA = {
   name: "Ikjoo Oh",
-  affiliation: "University of Wisconsin–Madison",
-  degree: "Computer Sciences & Data Science · B.S. expected Spring 2027",
+  degree: "Undergraduate student at the University of Wisconsin–Madison",
+  major: "Computer Sciences and Data Science",
+  certificate: "Economic Analytics",
   location: "Madison, Wisconsin",
   email: "ioh22@wisc.edu",
   github: "https://github.com/ikjoo5",
   linkedin: "https://kr.linkedin.com/in/ikjoo-oh-4814643ab/ko",
   cvUrl: "assets/CV_IkjooOh.pdf",
   bio: [
-    "I’m an undergraduate double majoring in Computer Sciences and Data Science at UW–Madison, where I’m also pursuing a certificate in Economic Analytics. My interests include computer vision, language models, and foundation models that work across images and text.",
+    "My research interests include computer vision, language models, vision-language models (VLMs), and foundation models.",
     "At the FEAP Lab, I work with Hantang Qin on vision-language models that inspect microscope images of electrohydrodynamic prints and recommend adjustments to the printing process. I also intern on the AI Orchestration Team at CNAPS.AI. Previously, I worked with Taehoon Ko at the Catholic University of Korea’s BIDA Lab on clinical terminology mapping and chronic disease prediction."
   ],
   authorUrls: {

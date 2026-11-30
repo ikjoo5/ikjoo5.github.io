@@ -34,12 +34,17 @@
 
   document.title = data.name;
   document.querySelector('#name').innerHTML = `${escape(data.name)}<span class="name-period" aria-hidden="true">.</span>`;
-  document.querySelector('#affiliation').textContent = data.affiliation;
   document.querySelector('#degree').textContent = data.degree;
-  document.querySelector('#biography').innerHTML = data.bio.map(paragraph => `<p>${escape(paragraph)}</p>`).join('');
+  document.querySelector('#major').textContent = data.major;
+  document.querySelector('#certificate').textContent = data.certificate;
+  document.querySelector('#biography').innerHTML = data.bio.map((paragraph, i) => {
+    const content = escape(paragraph);
+    return i === 0 ? `<p><strong>${content}</strong></p>` : `<p>${content}</p>`;
+  }).join('');
   document.querySelector('#footer-name').textContent = data.name;
   document.querySelector('#location').textContent = data.location;
   const email = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email) ? `mailto:${data.email}` : '';
+  document.querySelector('#contact-email').innerHTML = link(data.email, email, { email: true });
   document.querySelector('#profile-links').innerHTML = [
     link('Email', email, { email: true }),
     link('CV', data.cvUrl),

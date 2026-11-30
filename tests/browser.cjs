@@ -21,6 +21,18 @@ const { join } = require('node:path');
     assert.deepEqual(await profileLinks.getByRole('link').allInnerTexts(), ['Email', 'CV', 'GitHub', 'LinkedIn']);
     assert.doesNotMatch(await profileLinks.innerText(), /\bSOP\b/);
     assert.doesNotMatch(await page.locator('header').innerText(), /\bio\./i);
+    const about = page.locator('#about');
+    const name = about.getByRole('heading', { name: /Ikjoo Oh/, level: 1 });
+    const degree = about.locator('#degree');
+    assert.match(await degree.innerText(), /Undergraduate Student at (?:the )?University of Wisconsin[–-]Madison/i);
+    const intro = (await about.innerText()).replace(/\s+/g, ' ');
+    assert.match(intro, /Ikjoo Oh\.? Undergraduate Student at .*?Major: Computer Sciences and Data Science Certificate: Economic Analytics ioh22@wisc\.edu/i);
+    const contact = about.getByRole('link', { name: 'ioh22@wisc.edu', exact: true });
+    assert.equal(await contact.innerText(), 'ioh22@wisc.edu');
+    assert.equal(await contact.getAttribute('href'), 'mailto:ioh22@wisc.edu');
+    const firstBio = about.locator('#biography p').first();
+    const interests = firstBio.getByText(/^My research interests\b.*vision[-– ]language models \(VLMs\), and foundation models\.$/i);
+    assert.ok(await interests.evaluate(el => Number(getComputedStyle(el).fontWeight) >= 600), 'Emphasize the research interests sentence');
     const news = page.locator('#news');
     assert.match(await news.innerText(), /AMIA 2026/);
     assert.deepEqual(await news.evaluate(section => [
@@ -78,6 +90,8 @@ const { join } = require('node:path');
     for (const width of [320, 390, 768, 1024, 1440]) {
       await page.setViewportSize({ width, height: 900 });
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, `Overflow at ${width}px`);
+      const [headingBox, degreeBox] = await Promise.all([name.boundingBox(), degree.boundingBox()]);
+      assert.ok(headingBox && degreeBox && degreeBox.y >= headingBox.y + headingBox.height - 1, `Show undergraduate status beneath the name at ${width}px`);
     }
 
     // Exercise the editing workflow: local PDFs, external URLs, author highlighting,
