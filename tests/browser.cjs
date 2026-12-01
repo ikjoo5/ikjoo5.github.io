@@ -110,6 +110,20 @@ const { join } = require('node:path');
     const projects = page.locator('#project-list .project');
     const initialProjectCount = await projects.count();
     assert.ok(initialProjectCount > 0);
+    const ovarianDescription = await page.locator('#ovarian-tumor .project-description').innerText();
+    assert.match(ovarianDescription, /84% accuracy/);
+    const staticContext = await browser.newContext({ javaScriptEnabled: false });
+    const staticPage = await staticContext.newPage();
+    await staticPage.goto(new URL('#ovarian-tumor', base).href);
+    const staticProject = staticPage.locator('#ovarian-tumor:target');
+    assert.equal(await staticProject.locator('.project-description').innerText(), ovarianDescription);
+    await staticPage.waitForFunction(() => {
+      const target = document.querySelector('#ovarian-tumor:target');
+      const box = target.getBoundingClientRect();
+      return box.top < innerHeight && box.bottom > 0;
+    });
+    assert.equal(await staticPage.getByRole('link', { name: 'Projects', exact: true }).getAttribute('href'), '#projects');
+    await staticContext.close();
     assert.equal(await page.getByRole('link', { name: 'Email', exact: true }).getAttribute('href'), 'mailto:ioh22@wisc.edu');
     assert.equal(await page.locator('.unavailable[href]').count(), 0);
     const pdf = await page.request.get(await page.getByRole('link', { name: 'CV', exact: true }).getAttribute('href'));
@@ -140,7 +154,7 @@ const { join } = require('node:path');
     // Exercise the editing workflow: local PDFs, external URLs, author highlighting,
     // an added project, and refusal to turn unsafe URLs into active links.
     const content = readFileSync(join(__dirname, '..', 'site-data.js'), 'utf8');
-    await page.route('**/site-data.js', route => route.fulfill({
+    await page.route(url => url.pathname === new URL('site-data.js', base).pathname, route => route.fulfill({
       contentType: 'text/javascript',
       body: `${content}\n
         window.SITE_DATA.linkedin = 'https://www.linkedin.com/in/configured-profile/';

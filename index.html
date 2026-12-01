@@ -8,7 +8,7 @@
   <title>Ikjoo Oh</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
-  <script src="site-data.js" defer></script>
+  <script src="site-data.js?v=3c0c98f" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -61,9 +61,14 @@
       </section>
       <section id="projects" class="content-section" aria-labelledby="projects-heading">
         <div class="section-heading"><h2 id="projects-heading">Projects</h2></div>
-        <div id="project-list" class="entry-list"></div>
+        <div id="project-list" class="entry-list">
+          <article class="entry project" id="ovarian-tumor">
+            <h3>Ovarian Tumor Segmentation and Cancer Subtype Classification</h3>
+            <p class="project-description">I built a Mask R-CNN baseline to segment ovarian lesions on MRI, CT, and ultrasound, with the goal of distinguishing four malignant subtypes. Because lesions looked different across modalities, I narrowed the task to detecting ovarian cancer on CT. I used a denoising autoencoder to preprocess the CT scans and achieved 84% accuracy on this binary task.</p>
+          </article>
+        </div>
       </section>
-      <noscript><p class="noscript-note">Enable JavaScript to see publications and projects, or read the <a href="assets/CV_IkjooOh.pdf">CV (PDF)</a>.</p></noscript>
+      <noscript><p class="noscript-note">Enable JavaScript to see all publications and projects, or read the <a href="assets/CV_IkjooOh.pdf">CV (PDF)</a>.</p></noscript>
     </main>
     <footer class="site-footer"><a href="#main">Back to top <span aria-hidden="true">↑</span></a></footer>
   </div>
