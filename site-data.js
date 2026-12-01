@@ -35,6 +35,14 @@ window.SITE_DATA = {
       links: { slides: "assets/AMIA-2026-S116.pdf" }
     },
     {
+      id: "manufacturing-monitoring",
+      title: "An Online Vision-Language Monitoring and Advisory System for Micro- and Nano-Manufacturing",
+      authors: ["P. Zhang", "H. Ouidadi", "Ikjoo Oh", "J. Yun", "H. Qin"],
+      venue: "IISE Annual Conference, 2027 (Abstract submitted)",
+      description: "We use a vision-language model to inspect microscope images of electrohydrodynamic prints. The system assesses print quality and recommends changes to the printing process.",
+      links: {}
+    },
+    {
       id: "solar-filament",
       title: "Borrowing Shapes Across Instruments: Synthetic Training Images for Solar Filament Instance Segmentation",
       authors: ["Ikjoo Oh", "Taegwon Kang", "Seohee Min"],

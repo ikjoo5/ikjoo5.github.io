@@ -57,7 +57,7 @@ endobj
 /URI (https\072\057\057drive\056google\056com\057file\057d\0571Mb7W8\137G6O70ctdECytTQVo0DxY9l5hED\057view\077usp\075drivesdk)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 130.194 378.4 161.335 391.6 ]
+/Rect [ 130.194 328.9 161.335 342.1 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -70,14 +70,14 @@ endobj
 /URI (https\072\057\057feap\056wiscweb\056wisc\056edu\057)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 185.048 169.2 229.246 182.4 ]
+/Rect [ 185.048 147.2 229.246 160.4 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 7 0 obj
 <<
-/Length 5544
+/Length 5976
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -204,20 +204,29 @@ BT 1 0 0 1 0 6 Tm /F3+0 13.5 Tf 16.2 TL (Publications and Manuscripts) Tj T* ET
 n 0 2 m 492 2 l S
 Q
 q
-1 0 0 1 60 424.6 cm
+BT 0 0 0 rg 1 0 0 1 60 428.1 Tm /F2+0 11 Tf 0 Ts (1. P. Zhang, H. Ouidadi, ) Tj /F3+0 11 Tf 0 Ts (Ikjoo Oh) Tj /F2+0 11 Tf 0 Ts (, J. Yun, and H. Qin.) Tj ET
+Q
 q
-BT 1 0 0 1 0 3.5 Tm 14.5 TL 0 0 0 rg /F2+0 11 Tf 14.5 TL (1. Chansik Kim, ) Tj /F3+0 11 Tf 14.5 TL (Ikjoo Oh) Tj /F2+0 11 Tf 14.5 TL (, Jiho Kim, and Taehoon Ko.) Tj T* ET
+BT 0 0 0 rg 1 0 0 1 72.95 413.6 Tm /F2+0 11 Tf 0 Ts (An Online Vision-Language Monitoring and Advisory System for Micro- and Nano-Manufacturing.) Tj ET
+Q
+q
+BT 0 0 0 rg 1 0 0 1 72.95 399.1 Tm /F4+0 11 Tf 0 Ts (IISE Annual Conference, 2027. \(Abstract submitted\)) Tj ET
+Q
+q
+1 0 0 1 60 375.1 cm
+q
+BT 1 0 0 1 0 3.5 Tm 14.5 TL 0 0 0 rg /F2+0 11 Tf 14.5 TL (2. Chansik Kim, ) Tj /F3+0 11 Tf 14.5 TL (Ikjoo Oh) Tj /F2+0 11 Tf 14.5 TL (, Jiho Kim, and Taehoon Ko.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 60 393.6 cm
+1 0 0 1 60 344.1 cm
 q
 0 0 0 rg
 BT 1 0 0 1 12.95 18 Tm /F2+0 11 Tf 14.5 TL (Evaluation of RAG-Based Approach for SNOMED CT Concept Mapping of Multi-Institutional Local Clinical) Tj T* (Terminology.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 60 377.1 cm
+1 0 0 1 60 327.6 cm
 q
 .121569 .305882 .47451 RG
 n 70.194 2.125 m 101.335 2.125 l S
@@ -225,35 +234,35 @@ BT 1 0 0 1 12.95 3.5 Tm 14.5 TL 0 0 0 rg /F4+0 11 Tf 14.5 TL (AMIA 2026.) Tj /F2
 Q
 Q
 q
-BT 0 0 0 rg 1 0 0 1 72.95 364.1 Tm /F4+0 11 Tf 0 Ts (JAMIA ) Tj /FMarks 11 Tf 0 Ts (\227 R&R) Tj ET
+BT 0 0 0 rg 1 0 0 1 72.95 314.6 Tm /F4+0 11 Tf 0 Ts (JAMIA ) Tj /FMarks 11 Tf 0 Ts (\227 R&R) Tj ET
 Q
 q
-BT 0 0 0 rg 1 0 0 1 60 338.6 Tm /F2+0 11 Tf 0 Ts (2. ) Tj /F3+0 11 Tf 0 Ts (Ikjoo Oh) Tj /F2+0 11 Tf 0 Ts (, Taegwon Kang, and Seohee Min.) Tj ET
+BT 0 0 0 rg 1 0 0 1 60 294.1 Tm /F2+0 11 Tf 0 Ts (3. ) Tj /F3+0 11 Tf 0 Ts (Ikjoo Oh) Tj /F2+0 11 Tf 0 Ts (, Taegwon Kang, and Seohee Min.) Tj ET
 Q
 q
-BT 0 0 0 rg 1 0 0 1 72.95 322.1 Tm /F2+0 11 Tf 0 Ts (Borrowing Shapes Across Instruments: Synthetic Training Images for Solar Filament Instance Segmentation.) Tj ET
+BT 0 0 0 rg 1 0 0 1 72.95 279.6 Tm /F2+0 11 Tf 0 Ts (Borrowing Shapes Across Instruments: Synthetic Training Images for Solar Filament Instance Segmentation.) Tj ET
 Q
 q
-BT 0 0 0 rg 1 0 0 1 72.95 305.6 Tm /F4+0 11 Tf 0 Ts (Preprint in preparation.  ) Tj ET
+BT 0 0 0 rg 1 0 0 1 72.95 265.1 Tm /F4+0 11 Tf 0 Ts (Preprint in preparation.) Tj ET
 Q
 q
-BT 0 0 0 rg 1 0 0 1 60 280.1 Tm /F2+0 11 Tf 0 Ts (3. ) Tj /F3+0 11 Tf 0 Ts (Ikjoo Oh) Tj /FMarks 8.4 Tf 3.4 Ts (\206) Tj /F2+0 11 Tf 0 Ts (, Kanghyuck Lee) Tj /FMarks 8.4 Tf 3.4 Ts (\206) Tj /F2+0 11 Tf 0 Ts (, Eunsik Choi) Tj /FMarks 8.4 Tf 3.4 Ts (\206) Tj /F2+0 11 Tf 0 Ts (, In Yong Choi, Sung-Hwan Kim, and Taehoon Ko.) Tj ET
+BT 0 0 0 rg 1 0 0 1 60 244.6 Tm /F2+0 11 Tf 0 Ts (4. ) Tj /F3+0 11 Tf 0 Ts (Ikjoo Oh) Tj /FMarks 8.4 Tf 3.4 Ts (\206) Tj /F2+0 11 Tf 0 Ts (, Kanghyuck Lee) Tj /FMarks 8.4 Tf 3.4 Ts (\206) Tj /F2+0 11 Tf 0 Ts (, Eunsik Choi) Tj /FMarks 8.4 Tf 3.4 Ts (\206) Tj /F2+0 11 Tf 0 Ts (, In Yong Choi, Sung-Hwan Kim, and Taehoon Ko.) Tj ET
 Q
 q
-BT 0 0 0 rg 1 0 0 1 72.95 263.6 Tm /F2+0 11 Tf 0 Ts (Predicting comorbid chronic diseases using multi-label learning with electronic health records.) Tj ET
+BT 0 0 0 rg 1 0 0 1 72.95 230.1 Tm /F2+0 11 Tf 0 Ts (Predicting comorbid chronic diseases using multi-label learning with electronic health records.) Tj ET
 Q
 q
-BT 0 0 0 rg 1 0 0 1 72.95 247.1 Tm /F4+0 11 Tf 0 Ts (Manuscript under review.) Tj ET
+BT 0 0 0 rg 1 0 0 1 72.95 215.6 Tm /F4+0 11 Tf 0 Ts (Manuscript under review.) Tj ET
 Q
 q
-1 0 0 1 60 206.6 cm
+1 0 0 1 60 184.6 cm
 BT 1 0 0 1 0 6 Tm /F3+0 13.5 Tf 16.2 TL (Research Experience) Tj T* ET
 .65 w
 .266667 .266667 .266667 RG
 n 0 2 m 492 2 l S
 Q
 q
-1 0 0 1 60 185.4 cm
+1 0 0 1 60 163.4 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -276,7 +285,7 @@ Q
 Q
 Q
 q
-1 0 0 1 60 153.4 cm
+1 0 0 1 60 131.4 cm
 q
 .121569 .305882 .47451 RG
 n 125.048 16.625 m 169.246 16.625 l S
@@ -284,14 +293,14 @@ BT 1 0 0 1 0 18 Tm 14.5 TL 0 0 0 rg /F2+0 11 Tf 14.5 TL (Undergraduate Researche
 Q
 Q
 q
-1 0 0 1 60 134.9 cm
+1 0 0 1 60 112.9 cm
 q
 0 0 0 rg
 BT 1 0 0 1 0 3.5 Tm /F5+0 11 Tf 14.5 TL (VLM-Based Monitoring for Micro/Nano Manufacturing) Tj T* ET
 Q
 Q
 q
-1 0 0 1 60 101.9 cm
+1 0 0 1 60 79.9 cm
 q
 BT 1 0 0 1 0 18 Tm 0 0 0 rg /F2+0 10.5 Tf 12.6 TL (\001) Tj ET
 0 0 0 rg
@@ -299,7 +308,7 @@ BT 1 0 0 1 12 18 Tm /F2+0 11 Tf 14.5 TL (Develop an online VLM-based system for 
 Q
 Q
 q
-1 0 0 1 60 68.9 cm
+1 0 0 1 60 46.9 cm
 q
 BT 1 0 0 1 0 18 Tm 0 0 0 rg /F2+0 10.5 Tf 12.6 TL (\001) Tj ET
 0 0 0 rg
@@ -307,7 +316,7 @@ BT 1 0 0 1 12 18 Tm /F2+0 11 Tf 14.5 TL (Benchmark proprietary and open-weight V
 Q
 Q
 q
-1 0 0 1 60 55.9 cm
+1 0 0 1 60 33.9 cm
 Q
  
 
@@ -321,6 +330,7 @@ endobj
 /F4+0 18 0 R
 /F5+0 22 0 R
 /FMarks 26 0 R
+/FKorean 27 0 R
 >>
 endobj
 9 0 obj
@@ -731,6 +741,19 @@ endobj
 /Encoding /WinAnsiEncoding
 >>
 endobj
+27 0 obj
+<<
+/BaseFont /AAAAAA+MalgunGothic
+/FirstChar 0
+/FontDescriptor 28 0 R
+/LastChar 127
+/Name /F2+0
+/Subtype /TrueType
+/ToUnicode 30 0 R
+/Type /Font
+/Widths [ 475.0977 1000 1000 1000 1000 1000 1000 1000 1000 1000 1000 475.0977 475.0977 475.0977 475.0977 475.0977 475.0977 475.0977 475.0977 475.0977 475.0977 475.0977 475.0977 475.0977 475.0977 475.0977 475.0977 475.0977 475.0977 475.0977 475.0977 475.0977 351.5625 289.0625 395.0195 606.4453 550.7812 836.4258 817.8711 231.9336 304.6875 304.6875 424.8047 700.6836 218.75 410.1562 218.75 395.9961 550.7812 550.7812 550.7812 550.7812 550.7812 550.7812 550.7812 550.7812 550.7812 550.7812 218.75 218.75 700.6836 700.6836 700.6836 459.9609 979.4922 658.2031 583.4961 634.7656 717.2852 517.0898 498.5352 701.6602 724.6094 270.0195 359.8633 590.332 479.9805 916.9922 765.1367 773.4375 570.8008 773.4375 609.8633 542.9688 533.6914 702.6367 634.2773 953.6133 601.0742 563.4766 582.5195 304.6875 763.6719 304.6875 700.6836 425.7812 271.9727 520.0195 600.5859 472.6562 602.0508 535.1562 316.4062 602.0508 578.6133 246.0938 246.0938 505.8594 246.0938 879.8828 578.125 599.1211 600.5859 602.0508 353.5156 433.1055 344.7266 578.125 487.3047 736.3281 464.8438 492.6758 461.9141 304.6875 239.2578 304.6875 700.6836 662.5977 ]
+>>
+endobj
 28 0 obj
 <<
 /Ascent 799.8047
@@ -846,18 +869,241 @@ endobj
 /URI (https\072\057\057github\056com\057ikjoo5\057solar\137filament)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 275.7509 241.84 320.8944 255.4 ]
+/Rect [ 275.7509 164.84 320.8944 178.4 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 33 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ]
-/Length 2485
+/Length 6626
 >>
 stream
-Gau`T>BAQ/'n5n\3%p[s\e[q:Uh"V?'ZGp:oduKXfhU?.LkI$!,esRKg$5d03?W$7Y0;$s:=bg>2'=O7nt#5s?iWCi$f(bR%e+?:J,KpD&Ahl[60(J=3/>u%d;MPM-E&<4&VRD*`j!O(G5.73@lN6<:2"rlp@X>AE4's!M_D=0$a"?NNX&ncFG%AQ4+qL"fNS%VO)@u.I2IY?4=&$ge9@[6IFQp)g;6u4m.p?c`T,.g)cq1kaH"%Te?2l]/2eKFb\gB,')4#sQ>7`3%b(jbXu'd<VRDI)Mut^O`,YP1")gS_#;g:[4p8c]pPem$8In-0"4i58[\KJ4k2:]pp;)>Vp!Xki5C!%[[t0,Lf9qHKLPOa5*Ibm8B0+_]l$^CUi%j81gImd<6C'aIIJ\E#L)>P(>C0Z]-dLt4:-+.W16)#omCR_uq^b[Kf:&N^ZQ'ln\-=,8Ju9f$)9h/6l'tn=(jIud5CmmaFB4N,]h,dM7d7\(K(4gu&ek"Uf#[(&!&;igZT;@]s&sb*q:K%0_c)q769=-B>j"GR9W`N+]V5sXh0FD/2od"rg!a%d:"HH8#B';7R_u/(f(XU=NtL>p09#m(-4"Y_-Y`L`/V!?6+(.Z<C6n3oV,\#NJ>Sq3[N#']^a^03hB7K#)@UBM*'>/+7]URCJb/Jk3i34IWCR=#L1`WR6HLR=55E^GpLoaAd7g'bCFkQU1_JrBjsqU#cDC1pF5W*c.0kV>oT5#aDSP@=SuDe)ASA6cK%mT4ccS+JNMC8AH0s!2_<pqJ#+alR:?eqr>>,@aAS+A<87R?*Be%+I;j=r.//k&9KV:?>]Xg(N&(AKPgtZ7G3?>_fSR9VoVk(Y]:JMBso#p<0ME+.Yi4UfI1Uu"8d`soZV,L!-2<Be'b\iLC&uAOUBi,jod*DA[hc/\@do?@k^/N2,A,,_,rF<[0QeYV]SPNja$UEFGPEiC!c_,N)*uiErPo>fH6>7/Xj5TWk[/uJ@\:E&7)tPj`,,Q+L+Imi@]4O.$%?uV4FFH-YmS7@j-Z^q[_cDC0eDV=s]kJhBdTF1u[>3<6hCs\r,;1%rh[#f;Da#46lG/KK1e(1>)9e^V'TGVMQljuNVjEV5\Mop>)lC[e4Fd8iSUJckf@br3fb+)cF8>]m]cEXWh[<aiHj@b6i?F=k14q+BWL1\_=;IFg>ptQ(;02"50<hLoMHp(76`s=gR"n/hW_1>If1r$8]Kid$g'58BY\4@O)4,+YVQs].AB^3SE+Q@&f<IZfb4V3p+4qfuHO].UlVgMj%7T5IK@iPjG_PX/-2#9c\D#njWmPK_&]4r]1<t*+ZSat%X[ouh3_E9!>!W9gEDo^8Z,/i.hp>8X\rS5.WelrEeSo.P8-KO=M,37dTpW6'XhN^Ho;ZU^)#8ESq8;!,6!TB\5i3rqr]>n<;c>)]%8="Lm[OEnY(>+@R),^Uj?(JrJNnr\hk9U^KZk518[3]n't't);!Mb;O3k-ogN@2BJ_uN'RHM>1J\8lJkCC<YC8gGU_X14$&LdBrT%Q]IiKi1Ac>I't)iT7<8hp?hg3QhXbX*H[NX?3<0N%WYV&1s^?&Y!5=]Km)HFgCE7p+;&QKhNpA!Krn"DNei59@[077k7NlG-f2a5,GM6VWNL1nqTW_bonDiV5/2[Zp5J.2fP!GGqDF:;<&6AO]&<KN&:Q79GGW%,^a0.#%2*`-Pq<c]=DX]JUmJ&^fAN@X]bG",bpId$+_#_5$E(Tr<&FH9*)N8.I7m?4[>2E/YTM+%:/T?8RQ!T].8Fj,IMt$lJ/k;2cJ0%XmeV*(A*XZ.1!IC<3:f]S"ur<uKKV6"J3ibac9a6cIj0%Ek^EnOdRV5G,1r&*WuXUTeCmo&!aC#f`ZZ%Wo8Np"E['dHB4sTnHX)D81#C?8pEc.^jh5SR7(<6h;:<VFk_Zq6.6A&98#JqbEd@$2a5ZWgAQifh\%8b2!8Hq9Tj>*WsiecDhh&hhm@Wb)`Qc/Li5tJUji*Di\aW<G#AUgT8QQr=!\+aa6!G/[;Quh<aR8%1km^P40^>()oc`lcU`&:&!2deL)!9Hb(/V6,>gS^j5[?A5nue.KsIKq.Y8n2]Gd?M`GrNauZEDiH;0naeW"[^+BgMM-ZHg"kQGJK"AcG]_U%.\_H!4rTX1-o1]NEe(","-19/!FG.@d\GR&NDg*\*Yi105=7mRJHS8%3,hWGu?+e@15RfQ!4pY6j4Ni7,&`;63H,j7*2i'P!Hq#t#aNW(5NGH(G)9'm,h/W+V8_!<U5@k$=DO)1/%WaV2_YeL<#lhE9];jclM__2jd,kmp:ne^F0:-j;n=4+7)"]1am13$KN#doXjP$+<Lg*r;QilFq5&uccaAH&/)P!gHXQQ`YN\#0Do<cFtPZ&nolhL![-P]B)mX=cG[(]K[#'#DFr1/mh3:"o%<R'S?a]qemL<>]q7A?!UL*^#sVEg0jb`I]FFs#*;3#=N[8u*$[Wu>M?Kr-?0c\XG;qCdHIT>^~>
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT 1 0 0 1 54 25.25 Tm /F2+0 9 Tf 10.8 TL (Ikjoo Oh) Tj T* ET
+BT 1 0 0 1 553.2 25.25 Tm /F2+0 10 Tf 12 TL (2) Tj T* ET
+Q
+q
+1 0 0 1 60 723.8 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.9 Tm /F3+0 11.3 Tf 14.2 TL (The Catholic University of Korea) Tj T* ET
+Q
+Q
+q
+1 0 0 1 391.4355 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.7 Tm 15 0 Td /F2+0 10.5 Tf 14.2 TL (Jan. 2025 - May 2026) Tj T* -15 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 60 755 Tm /F4+0 10.5 Tf 12.6 TL (Research Experience \(continued\)) Tj T* ET
+Q
+q
+1 0 0 1 60 691.8 cm
+q
+BT 1 0 0 1 0 18 Tm 14.5 TL 0 0 0 rg /F2+0 11 Tf 14.5 TL (Undergraduate Researcher in Medical Informatics BIDA Lab) Tj  T* (Advisor: Taehoon Ko) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 673.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F5+0 11 Tf 14.5 TL (RAG-based Clinical Terminology Mapping) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 640.3 cm
+q
+BT 1 0 0 1 0 18 Tm 0 0 0 rg /F2+0 10.5 Tf 12.6 TL (\001) Tj ET
+BT 1 0 0 1 12 18 Tm -0.053 Tw 14.5 TL 0 0 0 rg /F2+0 11 Tf 14.5 TL (Increased clinical terminology mapping accuracy from ) Tj /F3+0 11 Tf 14.5 TL (60% to 93% \(+33\)) Tj /F2+0 11 Tf 14.5 TL ( through LLM-based candidate selection) Tj T* 0 Tw (and manual dataset curation and refinement.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 607.3 cm
+q
+BT 1 0 0 1 0 18 Tm 0 0 0 rg /F2+0 10.5 Tf 12.6 TL (\001) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 18 Tm /F2+0 11 Tf 14.5 TL (Developed a retrieval-augmented generation \(RAG\) framework to map multi-institutional local clinical terms to) Tj T* (SNOMED CT, RxNorm, and LOINC.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 588.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F5+0 11 Tf 14.5 TL (Chronic Disease Prediction from Electronic Health Records) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 555.8 cm
+q
+BT 1 0 0 1 0 18 Tm 0 0 0 rg /F2+0 10.5 Tf 12.6 TL (\001) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 18 Tm /F2+0 11 Tf 14.5 TL (Compared CatBoost, XGBoost, TabNet, and SAINT for multi-label prediction of four chronic diseases from) Tj T* (patient EHRs; interpreted key predictors using SHAP.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 518.8 cm
+BT 1 0 0 1 0 6 Tm /F3+0 13.5 Tf 16.2 TL (Industry Experience) Tj T* ET
+.65 w
+.266667 .266667 .266667 RG
+n 0 2 m 492 2 l S
+Q
+q
+1 0 0 1 60 497.6 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.9 Tm /F3+0 11.3 Tf 14.2 TL (CNAPS.AI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 401.0955 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.7 Tm 15 0 Td /F2+0 10.5 Tf 14.2 TL (Sep. 2026 - Present) Tj T* -15 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 60 480.1 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F2+0 11 Tf 14.5 TL (Intern, AI Orchestration Team) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 447.1 cm
+q
+BT 1 0 0 1 0 18 Tm 0 0 0 rg /F2+0 10.5 Tf 12.6 TL (\001) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 18 Tm /F2+0 11 Tf 14.5 TL (Optimize model selection and inference depth based on prompt length for a platform integrating Hugging Face) Tj T* (generative models.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 428.6 cm
+q
+BT 1 0 0 1 0 3.5 Tm 0 0 0 rg /F2+0 10.5 Tf 12.6 TL (\001) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 3.5 Tm /F2+0 11 Tf 14.5 TL (Refine prompt-driven interfaces for image, video, advertising, and presentation generation for nontechnical users.) Tj T* ET
+Q
+Q
+q
+BT 0 0 0 rg 1 0 0 1 60 408 Tm /F3+0 11.3 Tf 0 Ts (2026 Aichi-Nagoya Asian Games) Tj ET
+Q
+q
+BT 0 0 0 rg 1 0 0 1 484.632 408.8 Tm /F2+0 10.5 Tf 0 Ts (May - Aug. 2026) Tj ET
+Q
+q
+BT 0 0 0 rg 1 0 0 1 60 391.1 Tm /F2+0 11 Tf 0 Ts (Data Analyst \(Part-time\), South Korea National Esports Team \(League of Legends\)) Tj ET
+Q
+q
+BT 0 0 0 rg 1 0 0 1 60 373.1 Tm /F2+0 10.5 Tf (\001) Tj ET
+Q
+q
+BT 0 0 0 rg 1 0 0 1 72 373.1 Tm /F2+0 11 Tf 0 Ts (Built a multimodal esports analytics platform that combined game replay footage with data from the game API.) Tj ET
+Q
+q
+BT 0 0 0 rg 1 0 0 1 60 354.6 Tm /F2+0 10.5 Tf (\001) Tj ET
+Q
+q
+BT 0 0 0 rg 1 0 0 1 72 354.6 Tm /F2+0 11 Tf 0 Ts (Analyzed opposing teams, focusing on Taiwan and Japan, and delivered scouting reports to the national team.) Tj ET
+Q
+q
+1 0 0 1 0 -77 cm
+q
+1 0 0 1 60 391.6 cm
+BT 1 0 0 1 0 6 Tm /F3+0 13.5 Tf 16.2 TL (Selected Projects) Tj T* ET
+.65 w
+.266667 .266667 .266667 RG
+n 0 2 m 492 2 l S
+Q
+q
+1 0 0 1 60 370.4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.9 Tm /F3+0 11.3 Tf 14.2 TL (Multimodal AI-Based Esports Analytics Platform) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 337.4 cm
+q
+BT 1 0 0 1 0 18 Tm 0 0 0 rg /F2+0 10.5 Tf 12.6 TL (\001) Tj ET
+BT 1 0 0 1 12 18 Tm -0.030357 Tw 14.5 TL 0 0 0 rg /F2+0 11 Tf 14.5 TL (Improved detection accuracy from approximately ) Tj /F3+0 11 Tf 14.5 TL (30-40% to 90%) Tj /F2+0 11 Tf 14.5 TL ( through three rounds of dataset refinement and) Tj T* 0 Tw (synthetic data generation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 304.4 cm
+q
+BT 1 0 0 1 0 18 Tm 0 0 0 rg /F2+0 10.5 Tf 12.6 TL (\001) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 18 Tm /F2+0 11 Tf 14.5 TL (Built pipelines combining image, API, and spatiotemporal data into a unified CSV dataset for database storage and) Tj T* (analysis.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 271.4 cm
+q
+BT 1 0 0 1 0 18 Tm 0 0 0 rg /F2+0 10.5 Tf 12.6 TL (\001) Tj ET
+BT 1 0 0 1 12 18 Tm 14.5 TL 0 0 0 rg /F2+0 11 Tf 14.5 TL (Developed analytics software to query integrated data and provide in-game insights;) Tj  T* (early access planned for Spring 2027.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 255.4 cm
+Q
+q
+1 0 0 1 60 241.2 cm
+q
+.121569 .305882 .47451 RG
+n 215.7509 1.4875 m 260.8944 1.4875 l S
+BT 1 0 0 1 0 2.9 Tm 14.2 TL 0 0 0 rg /F3+0 11.3 Tf 14.2 TL (Solar Filament Segmentation Challenge 2026 ) Tj .121569 .305882 .47451 rg ([GitHub]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 193.7 cm
+q
+BT 1 0 0 1 0 32.5 Tm 0 0 0 rg /F2+0 10.5 Tf 12.6 TL (\001) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 32.5 Tm /F2+0 11 Tf 14.5 TL (Developed an instance-segmentation pipeline combining YOLO26s-seg and ConvNeXt-Tiny U-Net, with) Tj T* (limb-darkening correction, overlapping-tile inference, and test-time augmentation for full-resolution solar) Tj T* (observations.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 160.7 cm
+q
+BT 1 0 0 1 0 18 Tm 0 0 0 rg /F2+0 10.5 Tf 12.6 TL (\001) Tj ET
+BT 1 0 0 1 12 18 Tm 14.5 TL 0 0 0 rg /F2+0 11 Tf 14.5 TL (Implemented and evaluated a gated multiscale context module and CHASE-based shape synthesis, comparing) Tj T* (model variants with Panoptic Quality \() Tj /F3+0 11 Tf 14.5 TL (PQ) Tj /F2+0 11 Tf 14.5 TL (\) on a fixed validation split.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 142.2 cm
+q
+BT 1 0 0 1 0 3.5 Tm 0 0 0 rg /F2+0 10.5 Tf 12.6 TL (\001) Tj ET
+BT 1 0 0 1 12 3.5 Tm 14.5 TL 0 0 0 rg /F2+0 11 Tf 14.5 TL (Achieved ) Tj /F3+0 11 Tf 14.5 TL (PQ 0.49) Tj /F2+0 11 Tf 14.5 TL (, well above the ) Tj /F3+0 11 Tf 14.5 TL (0.35) Tj /F2+0 11 Tf 14.5 TL ( level identified by competition organizers as valuable.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 126.2 cm
+Q
+Q
+
 endstream
 endobj
 34 0 obj
@@ -884,18 +1130,291 @@ endobj
 /URI (https\072\057\057github\056com\057ikjoo5\057tracker\056ai)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 307.2779 712.44 352.4214 726 ]
+/Rect [ 307.2779 644.44 352.4214 658 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 36 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ]
-/Length 1912
+/Length 6154
 >>
 stream
-Gau`TgNM:1'Re;/S@@b,JEeY>p*l?*9gb@+-LJ]m*e^ZJ8o2\9A5`9sF!P6f#[oSB.g&oTKJ*/gZd2(Mi8E(ls-")R?ii!B?#Vro>_<uW!%)3#1YMZ:LYoV"a^G0U8A#K\--l5`G$njY4(N$%^Grd;&H^8L5@JR7PJ>?<e^^?h]_)_=a6qm=p&<+NO*GcUEo94D%1q]T;:id^EW#,DEBQ6#N.C[u3#m60Jg^n1\9tniJJU_mMkUfn,T&uoPi.N`&pS<@N>)r-6?U'g,6JRHYg=BePSp4h%;M7)$_ghc>12Jt8OE5'pr!m`<W@S!QGOrsPS\9cAuoO.LAcuFF3P@%f%*>fj$>?tH->lmB):sZ:5o.i[guSjQ.`/DL7N9LFC9qP@7rHq=NE3I=J?DeKbQK@:;N85M5W87)O>jJo5Rh?U1$Rg4j)QR3GjI!Dptsu*65I6j2Tp1eU:7$m7*$,mXjWKY!-NDTn1)>iT([!-'pKm=huTmNT*qB[:JJ4r1"u$;dQ[=9_[TB#Zmgp=]l,(jW(ANb^;!mI5@KPe4_>hFiGB8)K(5h9_I>UW*$fB1KK$n.OJe-USmVi].Yh*d^6+GeAM(1bP1Q&#EUJK10&9F7>W+f(9WA<1h5Tt@okZ#_Z,VUPHlgB=OE4n<XgW'(T#1uXn-gfC1Vg!#U,=CWuU2.a[#ldnLQUl<K6A'>+0#cAX9;:bdbOgpig7sa`6"QL=mfb@mpF.<&7Z+i"c7M>BC=H1%:5HB2k5)<cH*%DI(?IZs\tn:$iG'6up\Ik[^g(PO+94P1Rb1O:5=`2mKhc%Zf\&"'XNt@AC1XR5>3MD)2l3=`%J#?<mr,ZmLhOQ.63ZRp^t<YClG9>1b*OcL'rpClZ,2'KkVJ+Rb^r/5.ducpH&oL.[eo/;WN5,nVS!Cl21-Qdn>?[u-MH6&g,daIsJ+?JXna0Gs25S>QV7&Q:eJ8]Ji3c"PL,m#p1%'D#hCjU7q:V_]sdlX^(S]T*lFXJ&@7=n9ufPTPR87OL/o/OK`[,1_q)ZJ^$j4mkWupW+5RW7PBQ10CIk'q&M@b^"%k`0fY2_H+r)K+RJELc<+>"RE8"hI;.GN=A?Zm;6E?!u6d!l9:.[gOH<3"1J+%!S[ABLcdH'+\k"t&nXH_mD8SYoZd.61\@A3NR//nB%hm<ci#Ygns'ROJ5h"0OiWTl_sp</@k5LlPB:)Y*NWb.WQoRti&/H\6khfJL'HK0rGIZBOH0pc*(6Qfd.Qo02I"L!oMpV!_*X9Q8:V)&i]]^=$i+kn)I9j=\-m1Y67nJL`tjFZ`:5Z^Z"].TA/6+<4%V#^SMoVrQ8VZU:#0ScGu^MY.@Mdm;.[UH8J@'9Osc1e-HRd0@-,WOSl1gNedN/c6#5WZ\7[@=7dZ^c9P1.R4#$orZu?Fbo+ioHUX$+tCRZmafFkfZoMM(ZF@A$DG+t^@2C0cD1Fe6DP5cd.q86X]i3Sasm-/.F7JWIJLhP=g;e6,6H.u"1DX"HB'-4KZ(tI-5D))R*c5BlLR)$EekE%S[SBTn#8l!:cq.\`6]duaqP-G^jgc4Ju^iK408ZZOY[HE<_bKs$dVg"jJZ7W3U[`\$F0_rG8U3t8'KYI7L_3cbOEu>T(4k>PIBR?TP1o9G(Sm6JeGM)Jo54/QlI81hZ;S3b*.-P0$1:D"B"od%Pr-54I*9-fVVXm@fHIts%:Ps\E1;1`;]I7qB!%=t/h=RF>D7D+k%s-'a<`t'!0_NRtgR+Vk@W)+oKD0IWHZ7Vipu?U'WpmZ0-`LHCG".\Nr(>=A<ON""i701C_1Yf\aQ#VBp#$N_-$JH$iO<(dm5Bduh>YAokbsd(-M;%t]reFLK9f6+)p,Nk:ucYMp-Vbbb^3I1FBo/XE9qXU]JBqJIE\bS>7ZaIq=U`mqk)Jm"nqot!l"eE~>
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT 1 0 0 1 54 25.25 Tm /F2+0 9 Tf 10.8 TL (Ikjoo Oh) Tj T* ET
+BT 1 0 0 1 553.2 25.25 Tm /F2+0 10 Tf 12 TL (3) Tj T* ET
+Q
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 60 755 Tm /F4+0 10.5 Tf 12.6 TL (Selected Projects \(continued\)) Tj T* ET
+Q
+q
+1 0 0 1 0 611.8 cm
+q
+1 0 0 1 60 112 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.9 Tm /F3+0 11.3 Tf 14.2 TL (Ovarian Tumor Segmentation and Cancer Subtype Classification) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 79 cm
+q
+BT 1 0 0 1 0 18 Tm 0 0 0 rg /F2+0 10.5 Tf 12.6 TL (\001) Tj ET
+BT 1 0 0 1 12 18 Tm 14.5 TL 0 0 0 rg /F2+0 11 Tf 14.5 TL (Applied a denoising autoencoder to a U-Net baseline to reduce image noise,) Tj  T* (improving accuracy by approximately ) Tj /F3+0 11 Tf 14.5 TL (15%) Tj /F2+0 11 Tf 14.5 TL (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 60.5 cm
+q
+BT 1 0 0 1 0 3.5 Tm 0 0 0 rg /F2+0 10.5 Tf 12.6 TL (\001) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 3.5 Tm /F2+0 11 Tf 14.5 TL (Investigated heterogeneity across ultrasound, CT, and MRI data for ovarian cancer image analysis.) Tj T* ET
+Q
+Q
+Q
+q
+1 0 0 1 0 -68 cm
+q
+1 0 0 1 60 726 cm
+Q
+q
+1 0 0 1 60 711.8 cm
+q
+.121569 .305882 .47451 RG
+n 247.2779 1.4875 m 292.4214 1.4875 l S
+BT 1 0 0 1 0 2.9 Tm 14.2 TL 0 0 0 rg /F3+0 11.3 Tf 14.2 TL (tracker.ai: Vision-Based Retail Movement Analytics ) Tj .121569 .305882 .47451 rg ([GitHub]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 678.8 cm
+q
+BT 1 0 0 1 0 18 Tm 0 0 0 rg /F2+0 10.5 Tf 12.6 TL (\001) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 18 Tm /F2+0 11 Tf 14.5 TL (Built a CCTV analytics pipeline using pretrained MobileNet-SSD and temporary tracking to extract person) Tj T* (trajectories, zone-level observations, and timestamped CSV/JSON records from retail footage.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 645.8 cm
+q
+BT 1 0 0 1 0 18 Tm 0 0 0 rg /F2+0 10.5 Tf 12.6 TL (\001) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 18 Tm /F2+0 11 Tf 14.5 TL (Implemented manual homography-based floor projection and time-weighted spatial aggregation, visualizing) Tj T* (movement and dwell patterns in interactive 3D heatmaps with traceable data and image exports.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 629.8 cm
+Q
+q
+1 0 0 1 60 615.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.9 Tm /F3+0 11.3 Tf 14.2 TL (Bank Customer Retention Using Reinforcement Learning) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 582.6 cm
+q
+BT 1 0 0 1 0 18 Tm 0 0 0 rg /F2+0 10.5 Tf 12.6 TL (\001) Tj ET
+BT 1 0 0 1 12 18 Tm 14.5 TL 0 0 0 rg /F2+0 11 Tf 14.5 TL (Built a policy-based reinforcement learning prototype for customer-retention decisions) Tj  T* (using simulated banking data.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 549.6 cm
+q
+BT 1 0 0 1 0 18 Tm 0 0 0 rg /F2+0 10.5 Tf 12.6 TL (\001) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 18 Tm /F2+0 11 Tf 14.5 TL (Designed and evaluated rewards and policy behavior; visualized customer states, decisions, and retention outcomes) Tj T* (in Streamlit.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 512.6 cm
+BT 1 0 0 1 0 6 Tm /F3+0 13.5 Tf 16.2 TL (Leadership and Service) Tj T* ET
+.65 w
+.266667 .266667 .266667 RG
+n 0 2 m 492 2 l S
+Q
+q
+1 0 0 1 60 491.4 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.9 Tm /F3+0 11.3 Tf 14.2 TL (Data Science Lead, LIKELION Coding Club, UW-Madison) Tj T* ET
+Q
+Q
+q
+1 0 0 1 367.737 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.7 Tm 15 0 Td /F2+0 10.5 Tf 14.2 TL (Fall 2024; Spring, Fall 2026) Tj T* -15 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 60 479.4 cm
+Q
+q
+1 0 0 1 60 465.2 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.9 Tm /F3+0 11.3 Tf 14.2 TL (Undergraduate Peer Mentor, UW-Madison) Tj T* ET
+Q
+Q
+q
+1 0 0 1 391.4145 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.7 Tm 15 0 Td /F2+0 10.5 Tf 14.2 TL (Spring 2026 - Present) Tj T* -15 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 60 447.7 cm
+q
+BT 1 0 0 1 0 3.5 Tm 0 0 0 rg /F2+0 10.5 Tf 12.6 TL (\001) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 3.5 Tm /F2+0 11 Tf 14.5 TL (Mentored five undergraduates through ongoing academic and technical guidance.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 434.7 cm
+Q
+q
+1 0 0 1 60 420.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.9 Tm /F3+0 11.3 Tf 14.2 TL (Military Interpreter, Ground Operations Command) Tj T* ET
+Q
+Q
+q
+1 0 0 1 410.7975 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.7 Tm 15 0 Td /F2+0 10.5 Tf 14.2 TL (Feb. - Mar. 2023) Tj T* -15 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 60 388.5 cm
+q
+BT 1 0 0 1 0 18 Tm 0 0 0 rg /F2+0 10.5 Tf 12.6 TL (\001) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 18 Tm /F2+0 11 Tf 14.5 TL (Provided Korean-English interpretation and operational support to the U.S. Army during the joint ROK-U.S.) Tj T* (Freedom Shield exercise.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 351.5 cm
+BT 1 0 0 1 0 6 Tm /F3+0 13.5 Tf 16.2 TL (Honors and Awards) Tj T* ET
+.65 w
+.266667 .266667 .266667 RG
+n 0 2 m 492 2 l S
+Q
+q
+1 0 0 1 60 330.3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.9 Tm /F3+0 11.3 Tf 14.2 TL (Dean's List, UW-Madison) Tj T* ET
+Q
+Q
+q
+1 0 0 1 379.0245 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.7 Tm 15 0 Td /F2+0 10.5 Tf 14.2 TL (Fall 2024; Summer 2026) Tj T* -15 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 60 318.3 cm
+Q
+q
+1 0 0 1 60 304.1 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.9 Tm /F3+0 11.3 Tf 14.2 TL (Ideathon Finalist, LIKELION:US) Tj T* ET
+Q
+Q
+q
+1 0 0 1 440.1345 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.7 Tm 15 0 Td /F2+0 10.5 Tf 14.2 TL (Fall 2024) Tj T* -15 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+BT 0 0 0 rg 1 0 0 1 60 280.8 Tm /F3+0 11.3 Tf 0 Ts (Champion, KeG Presidential Amateur Esports Competition, Chungju Regional Qualifier) Tj ET
+Q
+q
+BT 0 0 0 rg 1 0 0 1 531.84 281.6 Tm /F2+0 10.5 Tf 0 Ts (2019) Tj ET
+Q
+q
+1 0 0 1 60 240.9 cm
+BT 1 0 0 1 0 6 Tm /F3+0 13.5 Tf 16.2 TL (Technical Skills) Tj T* ET
+.65 w
+.266667 .266667 .266667 RG
+n 0 2 m 492 2 l S
+Q
+q
+1 0 0 1 60 219.4 cm
+q
+BT 1 0 0 1 0 3.5 Tm 14.5 TL 0 0 0 rg /F3+0 11 Tf 14.5 TL (Languages:) Tj /F2+0 11 Tf 14.5 TL ( Python, Java, C, SQL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 201.9 cm
+q
+BT 1 0 0 1 0 3.5 Tm 14.5 TL 0 0 0 rg /F3+0 11 Tf 14.5 TL (Machine learning:) Tj /F2+0 11 Tf 14.5 TL ( PyTorch, TensorFlow, Keras, scikit-learn, SHAP) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 184.4 cm
+q
+BT 1 0 0 1 0 3.5 Tm 14.5 TL 0 0 0 rg /F3+0 11 Tf 14.5 TL (Data and infrastructure:) Tj /F2+0 11 Tf 14.5 TL ( pandas, NumPy, Matplotlib, Seaborn, Linux, Docker, AWS) Tj T* ET
+Q
+Q
+Q
+
 endstream
 endobj
 37 0 obj
@@ -999,7 +1518,7 @@ endobj
 endobj
 xref
 0 40
-0000000027 65535 f 
+0000000000 65535 f 
 0000000015 00000 n 
 0000000172 00000 n 
 0000000245 00000 n 
@@ -1007,38 +1526,38 @@ xref
 0000000644 00000 n 
 0000000907 00000 n 
 0000001102 00000 n 
-0000006698 00000 n 
-0000006796 00000 n 
-0000006903 00000 n 
-0000007535 00000 n 
-0000007761 00000 n 
-0000020945 00000 n 
-0000021705 00000 n 
-0000022333 00000 n 
-0000022563 00000 n 
-0000036001 00000 n 
-0000036754 00000 n 
-0000037384 00000 n 
-0000037614 00000 n 
-0000051321 00000 n 
-0000052075 00000 n 
-0000052709 00000 n 
-0000052949 00000 n 
-0000067040 00000 n 
-0000067799 00000 n 
-0000000000 00001 f 
-0000067899 00000 n 
-0000068156 00000 n 
-0000084859 00000 n 
-0000085651 00000 n 
-0000085861 00000 n 
-0000086070 00000 n 
-0000088648 00000 n 
-0000088858 00000 n 
-0000089061 00000 n 
-0000091066 00000 n 
-0000091265 00000 n 
-0000115658 00000 n 
+0000007130 00000 n 
+0000007244 00000 n 
+0000007351 00000 n 
+0000007983 00000 n 
+0000008209 00000 n 
+0000021393 00000 n 
+0000022153 00000 n 
+0000022781 00000 n 
+0000023011 00000 n 
+0000036449 00000 n 
+0000037202 00000 n 
+0000037832 00000 n 
+0000038062 00000 n 
+0000051769 00000 n 
+0000052523 00000 n 
+0000053157 00000 n 
+0000053397 00000 n 
+0000067488 00000 n 
+0000068247 00000 n 
+0000068347 00000 n 
+0000069624 00000 n 
+0000069881 00000 n 
+0000086584 00000 n 
+0000087376 00000 n 
+0000087586 00000 n 
+0000087795 00000 n 
+0000094474 00000 n 
+0000094684 00000 n 
+0000094887 00000 n 
+0000101094 00000 n 
+0000101293 00000 n 
+0000125686 00000 n 
 trailer
 <<
 /Size 40
@@ -1047,5 +1566,5 @@ trailer
 /ID [ <10e522cbce1d77de353a3c0391d938b1> <10e522cbce1d77de353a3c0391d938b1> ]
 >>
 startxref
-115987
+126015
 %%EOF
