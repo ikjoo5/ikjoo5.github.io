@@ -93,7 +93,7 @@ window.SITE_DATA = {
     {
       id: "ovarian-tumor",
       title: "Ovarian Tumor Segmentation and Cancer Subtype Classification",
-      description: "I added a denoising autoencoder to a U-Net baseline and studied how ultrasound, CT, and MRI images differ in ovarian cancer analysis.",
+      description: "I built a Mask R-CNN baseline to segment ovarian lesions on MRI, CT, and ultrasound, with the goal of distinguishing four malignant subtypes. Because lesions looked different across modalities, I narrowed the task to detecting ovarian cancer on CT. I used a denoising autoencoder to preprocess the CT scans and achieved 84% accuracy on this binary task.",
       links: {}
     },
     {
