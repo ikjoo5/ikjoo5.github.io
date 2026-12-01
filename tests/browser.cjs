@@ -60,7 +60,10 @@ const { join } = require('node:path');
     assert.match(await paragraphs.nth(2).innerText(), /^Previously, I worked with Professor Taehoon Ko/);
     assert.match(await paragraphs.nth(3).innerText(), /^In industry, I’m currently an intern/);
     const news = page.locator('#news');
-    assert.match(await news.innerText(), /AMIA 2026/);
+    const preprintUrl = 'https://arxiv.org/abs/2611.38633';
+    const newsItems = news.getByRole('listitem');
+    assert.equal(await newsItems.first().getByRole('link').getAttribute('href'), preprintUrl);
+    assert.match(await newsItems.nth(1).innerText(), /AMIA 2026/);
     assert.deepEqual(await news.evaluate(section => [
       section.previousElementSibling?.id, section.nextElementSibling?.id
     ]), ['about', 'publications'], 'Latest News should follow the introduction and precede publications');
@@ -79,6 +82,11 @@ const { join } = require('node:path');
     const authorLinks = publications.locator('.authors a[href^="https://"]');
     assert.ok((await authorLinks.allTextContents()).some(author => author !== 'Ikjoo Oh'), 'Link a collaborator profile');
     assert.equal(await publications.locator('.research-description').count(), 4);
+    const solar = publications.nth(2);
+    assert.equal(await solar.getAttribute('id'), 'solar-filament');
+    assert.equal(await solar.locator('h3 a').getAttribute('href'), preprintUrl);
+    assert.equal(await solar.getByRole('link', { name: /^Paper:/ }).getAttribute('href'), preprintUrl);
+    assert.equal(await solar.getByRole('link', { name: /^Code:/ }).getAttribute('href'), 'https://github.com/ikjoo5/solar_filament');
     const figures = await publications.locator('img').all();
     assert.equal(figures.length, 3);
     for (const figure of figures) {
@@ -123,6 +131,8 @@ const { join } = require('node:path');
     for (const width of [320, 390, 768, 1024, 1440]) {
       await page.setViewportSize({ width, height: 900 });
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, `Overflow at ${width}px`);
+      const [latest, previous] = await Promise.all([newsItems.first().boundingBox(), newsItems.nth(1).boundingBox()]);
+      assert.ok(previous.y >= latest.y + latest.height - 1, `Stack news entries at ${width}px`);
       const [headingBox, degreeBox] = await Promise.all([name.boundingBox(), degree.boundingBox()]);
       assert.ok(headingBox && degreeBox && degreeBox.y >= headingBox.y + headingBox.height - 1, `Show undergraduate status beneath the name at ${width}px`);
     }

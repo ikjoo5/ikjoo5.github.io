@@ -24,6 +24,7 @@ p, h1, h2, h3 { margin: 0; }
 .site-header nav a:hover { color: var(--accent); }
 .news-section { padding: 20px 0; border-top: 1px solid var(--line); display: flex; align-items: baseline; gap: 26px; }
 .news-section h2 { color: var(--accent); font: 600 11px/1.5 var(--sans); letter-spacing: 1.3px; text-transform: uppercase; white-space: nowrap; }
+.news-list { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
 .news-row { display: flex; gap: 16px; align-items: baseline; font-size: 14px; line-height: 1.5; }
 .news-row time { font-size: 12px; white-space: nowrap; color: var(--muted); }
 .news-row a { color: var(--ink); text-decoration: underline; text-decoration-color: #a4afa2; }
@@ -81,7 +82,8 @@ h3 a:hover { color: var(--accent); }
   .academic-details { grid-area: details; }
   .intro .biography { grid-area: bio; }
   .news-section { display: block; padding: 14px 0; }
-  .news-row { margin-top: 5px; gap: 12px; font-size: 13px; }
+  .news-list { margin-top: 5px; }
+  .news-row { gap: 12px; font-size: 13px; }
   .news-row time { font-size: 11px; }
   h1 { font-size: clamp(39px, 11vw, 46px); }
   .degree { font-size: 14px; }

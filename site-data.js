@@ -58,13 +58,13 @@ window.SITE_DATA = {
       id: "solar-filament",
       title: "Borrowing Shapes Across Instruments: Synthetic Training Images for Solar Filament Instance Segmentation",
       authors: ["Ikjoo Oh", "Taegwon Kang", "Seohee Min"],
-      venue: "Preprint in preparation",
-      description: "We used filament shapes from CHASE solar observations to generate synthetic training images. We evaluated how well segmentation models distinguish individual filaments using panoptic quality on a fixed validation set.",
+      venue: "arXiv:2611.38633 (2026)",
+      description: "We created synthetic training images by pasting GONG filament cutouts onto solar backgrounds and rendering CHASE filament outlines with contrast measured in GONG observations. On 91 GONG development images, the full model scored 0.4819 in panoptic quality, compared with 0.4719 for the original ensemble.",
       image: "assets/research/solar.jpg",
       imageAlt: "Dark filaments near the solar limb in a GONG H-alpha observation from June 4, 2010.",
       imageCredit: "GONG/NSO observation from SWEFil, Antonio Reche and Consuelo Cid (CC BY 4.0). Cropped. View the observation credits and data.",
       figureUrl: "https://github.com/ikjoo5/solar_filament/blob/main/docs/assets/readme/README.md#observation-and-annotation-credits",
-      links: { code: "https://github.com/ikjoo5/solar_filament" }
+      links: { paper: "https://arxiv.org/abs/2611.38633", code: "https://github.com/ikjoo5/solar_filament" }
     },
     {
       id: "chronic-diseases",
