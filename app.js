@@ -38,7 +38,9 @@
   document.querySelector('#major').textContent = data.major;
   document.querySelector('#certificate').textContent = data.certificate;
   document.querySelector('#biography').innerHTML = data.bio.map((paragraph, i) => {
-    const content = escape(paragraph);
+    const content = Array.isArray(paragraph)
+      ? paragraph.map(part => typeof part === 'string' ? escape(part) : link(part.text, part.url)).join('')
+      : escape(paragraph);
     const formatted = i === 0 ? content.replace('research interests', '<strong>$&</strong>') : content;
     return `<p>${formatted}</p>`;
   }).join('');

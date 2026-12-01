@@ -11,7 +11,19 @@ window.SITE_DATA = {
   cvUrl: "assets/CV_IkjooOh.pdf",
   bio: [
     "My research interests include computer vision, language models, vision-language models (VLMs), and foundation models.",
-    "At the FEAP Lab, I work with Hantang Qin on vision-language models that inspect microscope images of electrohydrodynamic prints and recommend adjustments to the printing process. I also intern on the AI Orchestration Team at CNAPS.AI. Previously, I worked with Taehoon Ko at the Catholic University of Korea’s BIDA Lab on clinical terminology mapping and chronic disease prediction."
+    [
+      "I’m an undergraduate researcher in the FEAP Lab at UW–Madison, where I’m advised by Professor ",
+      { text: "Hantang Qin", url: "https://scholar.google.com/citations?user=GJ1sXOUAAAAJ&hl=en" },
+      ". I work closely with ",
+      { text: "Pengyu Zhang", url: "https://scholar.google.com/citations?user=SIP-HDIAAAAJ&hl=en" },
+      " on vision-language models that analyze microscope images of electrohydrodynamic prints and recommend adjustments to the printing process."
+    ],
+    [
+      "Previously, I worked with Professor ",
+      { text: "Taehoon Ko", url: "https://scholar.google.com/scholar?q=author%3A%22Taehoon+Ko%22+medical+informatics" },
+      " in the BIDA Lab at the Catholic University of Korea. I used a large language model with retrieval-augmented generation to map hospitals’ local clinical terms to SNOMED CT. In a separate study, I compared tree-based models (CatBoost and XGBoost) with neural networks (TabNet and SAINT) for predicting co-occurring chronic diseases from electronic health records."
+    ],
+    "In industry, I’m currently an intern on the AI Orchestration Team at CNAPS.AI, where I use prompt length to guide model selection and adjust inference depth."
   ],
   authorUrls: {
     "Ikjoo Oh": "https://ikjoo5.github.io/",

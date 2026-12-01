@@ -30,10 +30,13 @@ const { join } = require('node:path');
     const contact = about.getByRole('link', { name: 'ioh22@wisc.edu', exact: true });
     assert.equal(await contact.innerText(), 'ioh22@wisc.edu');
     assert.equal(await contact.getAttribute('href'), 'mailto:ioh22@wisc.edu');
-    const firstBio = about.locator('#biography p').first();
+    const biography = about.locator('#biography');
+    const paragraphs = biography.locator('p');
+    assert.equal(await paragraphs.count(), 4);
+    const firstBio = paragraphs.first();
     assert.equal(await firstBio.innerText(), 'My research interests include computer vision, language models, vision-language models (VLMs), and foundation models.');
-    const boldText = await firstBio.evaluate(paragraph => {
-      const text = document.createTreeWalker(paragraph, NodeFilter.SHOW_TEXT);
+    const boldText = await biography.evaluate(section => {
+      const text = document.createTreeWalker(section, NodeFilter.SHOW_TEXT);
       let bold = '';
       while (text.nextNode()) {
         if (Number(getComputedStyle(text.currentNode.parentElement).fontWeight) >= 600) bold += text.currentNode.textContent;
@@ -41,6 +44,21 @@ const { join } = require('node:path');
       return bold;
     });
     assert.equal(boldText, 'research interests');
+    const biographyLinks = await paragraphs.evaluateAll(elements => elements.map(paragraph =>
+      Array.from(paragraph.querySelectorAll('a'), link => [link.textContent, link.href])
+    ));
+    assert.deepEqual(biographyLinks, [
+      [],
+      [
+        ['Hantang Qin', 'https://scholar.google.com/citations?user=GJ1sXOUAAAAJ&hl=en'],
+        ['Pengyu Zhang', 'https://scholar.google.com/citations?user=SIP-HDIAAAAJ&hl=en']
+      ],
+      [['Taehoon Ko', 'https://scholar.google.com/scholar?q=author%3A%22Taehoon+Ko%22+medical+informatics']],
+      []
+    ]);
+    assert.match(await paragraphs.nth(1).innerText(), /Professor Hantang Qin\. I work closely with Pengyu Zhang/);
+    assert.match(await paragraphs.nth(2).innerText(), /^Previously, I worked with Professor Taehoon Ko/);
+    assert.match(await paragraphs.nth(3).innerText(), /^In industry, I’m currently an intern/);
     const news = page.locator('#news');
     assert.match(await news.innerText(), /AMIA 2026/);
     assert.deepEqual(await news.evaluate(section => [

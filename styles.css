@@ -38,6 +38,7 @@ h1 { font-family: var(--serif); font-weight: 400; font-size: 55px; line-height: 
 .academic-details strong { color: var(--ink); font-weight: 600; }
 .biography { margin-top: 25px; max-width: 750px; }
 .biography p { margin-bottom: 13px; font-size: 15px; line-height: 1.85; }
+.biography a { text-decoration: underline; }
 .unavailable { color: var(--muted); cursor: default; }
 .content-section { padding: 28px 0 10px; border-top: 1px solid var(--line); }
 .section-heading { display: flex; align-items: baseline; gap: 10px; margin-bottom: 5px; }
