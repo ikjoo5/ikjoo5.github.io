@@ -877,7 +877,7 @@ endstream
 endobj
 33 0 obj
 <<
-/Annots [ 34 0 R ]
+/Annots [ 34 0 R 42 0 R ]
 /Contents 35 0 R
 /MediaBox [ 0 0 612 792 ]
 /Parent 2 0 R
@@ -906,7 +906,7 @@ endobj
 endobj
 35 0 obj
 <<
-/Length 6626
+/Length 6747
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -1071,7 +1071,9 @@ q
 1 0 0 1 60 370.4 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2.9 Tm /F3+0 11.3 Tf 14.2 TL (Multimodal AI-Based Esports Analytics Platform) Tj T* ET
+.121569 .305882 .47451 RG
+n 235.5598 1.4875 m 353.0346 1.4875 l S
+BT 1 0 0 1 0 2.9 Tm /F3+0 11.3 Tf 14.2 TL (Multimodal AI-Based Esports Analytics Platform ) Tj .121569 .305882 .47451 rg ([WardSense demo video]) Tj T* ET
 Q
 Q
 q
@@ -1546,8 +1548,22 @@ endobj
 /Trapped /False
 >>
 endobj
+42 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 295.5598 294.04 413.0346 307.6 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057drive\056google\056com\057file\057d\0571qm6iOK8sWV6NazBAXK6lxzYuvGZUpwUI\057view\077usp\075drive\137link)
+>>
+/P 33 0 R
+>>
+endobj
 xref
-0 42
+0 43
 0000000000 65535 f 
 0000000015 00000 n 
 0000000172 00000 n 
@@ -1582,21 +1598,22 @@ xref
 0000070564 00000 n 
 0000087267 00000 n 
 0000088059 00000 n 
-0000088270 00000 n 
-0000088479 00000 n 
-0000095158 00000 n 
-0000095369 00000 n 
-0000095572 00000 n 
-0000101779 00000 n 
-0000101978 00000 n 
-0000126371 00000 n 
+0000088277 00000 n 
+0000088486 00000 n 
+0000095286 00000 n 
+0000095497 00000 n 
+0000095700 00000 n 
+0000101907 00000 n 
+0000102106 00000 n 
+0000126499 00000 n 
+0000126828 00000 n 
 trailer
 <<
-/Size 42
+/Size 43
 /Root 1 0 R
 /Info 41 0 R
 /ID [ <10e522cbce1d77de353a3c0391d938b1> <10e522cbce1d77de353a3c0391d938b1> ]
 >>
 startxref
-126700
+127107
 %%EOF

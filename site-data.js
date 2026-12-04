@@ -80,9 +80,9 @@ window.SITE_DATA = {
   projects: [
     {
       id: "esports-analytics",
-      title: "Multimodal AI-Based Esports Analytics Platform",
+      title: "WardSense: Multimodal AI-Based Esports Analytics Platform",
       description: "I combined image detections, API data, and player positions over time to support in-game queries. Refining the training data and adding synthetic examples raised detection accuracy from roughly 30–40% to 90%.",
-      links: {}
+      links: { demo: "https://drive.google.com/file/d/1qm6iOK8sWV6NazBAXK6lxzYuvGZUpwUI/view?usp=drive_link" }
     },
     {
       id: "solar-challenge",
